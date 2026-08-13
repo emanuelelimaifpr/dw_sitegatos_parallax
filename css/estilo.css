@@ -1,0 +1,157 @@
+html, body {
+
+    height:100%; 
+    margin:0; 
+    color: #836733; 
+
+}
+
+.caption {
+
+    position: absolute; 
+    left: 0; 
+    top: 50%; 
+    width: 100%; 
+    text-align: center;
+    color: #000;
+
+}
+
+.caption span.border{ 
+
+    background-color: #dd6f43d0;
+    color: #fff;
+    padding: 18px; 
+    font-size: 25px;
+    letter-spacing: 10px; 
+}
+
+
+.parallax1 {
+    position: relative;
+    background-image: url(../img/cat_parallax1.jpg); 
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax2 {
+    position: relative;
+    background-image: url(../img/cat_parallax2.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax3 {
+    position: relative;
+    background-image: url(../img/cat_parallax3.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax4 {
+    position: relative;
+    background-image: url(../img/cat_parallax4.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax5 {
+    position: relative;
+    background-image: url(../img/cat_parallax5.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax6 {
+    position: relative;
+    background-image: url(../img/cat_parallax6.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax7 {
+    position: relative;
+    background-image: url(../img/cat_parallax7.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.parallax8 {
+    position: relative;
+    background-image: url(../img/cat_parallax8.jpg);  
+    height: 100%; 
+    opacity: 0.65; 
+    background-attachment: fixed; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+}
+
+.box1, .box2, .box3, .box4, .box5, .box7 {
+    color: #777;
+    background-color: white;
+    text-align: justify;
+    padding: 50px 80px;
+}
+
+.box2 h3 {
+    text-align: center;
+}
+
+b {
+    color: #dd6f43d0;
+}
+
+.box6 {
+
+    padding: 50px;
+    display: flex;
+    justify-content:space-between;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.box8 p {
+    text-align: center;
+}
+
+.link {
+    border: solid 1px;
+    width: 100px;
+    padding: 10px;
+    text-align: center;
+    background-color: #dd6f43d0;
+    color: white;
+}
